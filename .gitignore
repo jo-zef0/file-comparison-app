@@ -1,0 +1,8 @@
+# Ignore the virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore local OS metadata
+.DS_Store
+Thumbs.db
