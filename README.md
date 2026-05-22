@@ -59,7 +59,7 @@ pip install streamlit
    ```
 2. Open the script and update the file paths at the bottom, or import `compare_files` into your own workflow, then execute:
    ```bash
-   python compare.py
+   python compare_files.py
    ```
 
 ### Option B: Using the Web App
